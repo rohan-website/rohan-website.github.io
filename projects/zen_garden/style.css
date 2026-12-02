@@ -15,3 +15,35 @@
 .menu-item:focus-within .submenu {
     display: block;
 }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, sans-serif; max-width: 900px; margin: 0 auto; }
+    img { display: block; width: 100%; background: #ddd; }
+    p { color: #555; line-height: 1.6; margin-bottom: 0.5rem; }
+    /* Layout */
+    .c1 {
+      display: grid;
+      grid:
+        'logo space dropdowns' auto
+        / 1fr 1fr 3fr;
+      gap: 1rem;
+      padding: 1rem;
+    }
+    .c2 {
+      grid-area: logo;
+      height: 2.5rem;
+      width: 3.33rem;
+    }
+
+    .c3 {
+      display: flex;
+      align-items: center;
+      justify-content: end;
+      gap: 1rem;
+      grid-area: dropdowns;
+      padding: 1rem;
+    }
+.menu {
+list-style-type: none;
+padding: 0;
+margin: 0;
+}
